@@ -1,7 +1,6 @@
 # RION 
 ***
-cao8899_co
-2296ttt_com
+www_avdvd_info
 ***
 http://www.jambotube.com  
 https://fc2livecn.com/adult/
